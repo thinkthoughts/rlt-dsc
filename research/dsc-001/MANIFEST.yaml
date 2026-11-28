@@ -1,0 +1,17 @@
+schema_version: 1
+research_id: RLT-DSC-001a
+status: documentation_baseline
+source:
+  repository: https://github.com/thinkthoughts/CurecoinSource
+  upstream: https://github.com/cygnusxi/CurecoinSource
+  commit: a3eb106715638e316eb03af383dc27aad2e89536
+  tree: fed743db72bbc8b4c63d07d098885176e85a442d
+assessment:
+  repository: https://github.com/thinkthoughts/CurecoinSource
+  commit: a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58
+  tree: 2998954575080063ad8add9ada8463bc1d66a3d3
+  report: RLT-DSC-001-SOURCE-ASSESSMENT.md
+  evidence_directory: rlt-dsc-001/
+  reproduction_entrypoint: rlt-dsc-001/run_all.sh
+  independent_execution: not_performed
+  acceptance: pending

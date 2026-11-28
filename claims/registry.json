@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "research_id": "RLT-DSC-001",
+  "status": "provisional",
+  "claims": [
+    {
+      "id": "DSC-V1",
+      "title": "Registration encoding and reference decoding",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V2",
+      "title": "Subsidy table and reachable subsidy upper bound",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V3",
+      "title": "Staking-rate termination and output bounds",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V4",
+      "title": "Conditional signed integer arithmetic safety",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V5",
+      "title": "Money-supply bookkeeping identity",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-SUS-01",
+      "title": "Contribution-to-reward correspondence",
+      "status": "proposed",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-SUS-02",
+      "title": "Resource-to-useful-work correspondence",
+      "status": "proposed",
+      "accepted_evidence": []
+    }
+  ]
+}
