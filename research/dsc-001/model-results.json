@@ -1,0 +1,24 @@
+{
+  "V1_permutations": 1587,
+  "V2_subsidy_upper_bound_units": 26265418500000,
+  "V3_abstract_rates": [
+    {
+      "depth": 4,
+      "leaves": 16,
+      "max": 130000,
+      "min": 17500
+    },
+    {
+      "depth": 6,
+      "leaves": 64,
+      "max": 520000,
+      "min": 47500
+    }
+  ],
+  "V4_bounds": {
+    "130000": 2149970171761,
+    "520000": 537492542940
+  },
+  "V5_synthetic_final_supply": 110,
+  "scope": "independent abstract models only"
+}
