@@ -9,7 +9,7 @@ Investigate the correspondence between scientific computation, recorded contribu
 | Stage | Deliverable | Status |
 | --- | --- | --- |
 | 001a | Purpose, architecture, policy, manifest and provisional claim register | Documentation baseline |
-| 001b | Exact specifications for V1–V5 and independent review obligations | Planned |
+| 001b | [Candidate specifications and independent review obligations](RLT-DSC-001b.md) | Registered; acceptance pending |
 | 001c | Independent reproduction, adversarial checks and acceptance gate | Planned |
 | 002 | Checked mathematical proofs and source correspondence | Planned |
 | 003 | Scientific contribution-to-reward correspondence | Planned |

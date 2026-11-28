@@ -7,31 +7,87 @@
       "id": "DSC-V1",
       "title": "Registration encoding and reference decoding",
       "status": "proposed",
-      "accepted_evidence": []
+      "accepted_evidence": [],
+      "specification": "docs/RLT-DSC-001b.md#dsc-v1",
+      "source_baseline": "a3eb106715638e316eb03af383dc27aad2e89536",
+      "reported_evidence": {
+        "commit": "a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58",
+        "status": "not_independently_accepted"
+      },
+      "review_obligations": [
+        "R1",
+        "R2",
+        "R8"
+      ]
     },
     {
       "id": "DSC-V2",
       "title": "Subsidy table and reachable subsidy upper bound",
       "status": "proposed",
-      "accepted_evidence": []
+      "accepted_evidence": [],
+      "specification": "docs/RLT-DSC-001b.md#dsc-v2",
+      "source_baseline": "a3eb106715638e316eb03af383dc27aad2e89536",
+      "reported_evidence": {
+        "commit": "a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58",
+        "status": "not_independently_accepted"
+      },
+      "review_obligations": [
+        "R3",
+        "R6",
+        "R8"
+      ]
     },
     {
       "id": "DSC-V3",
       "title": "Staking-rate termination and output bounds",
       "status": "proposed",
-      "accepted_evidence": []
+      "accepted_evidence": [],
+      "specification": "docs/RLT-DSC-001b.md#dsc-v3",
+      "source_baseline": "a3eb106715638e316eb03af383dc27aad2e89536",
+      "reported_evidence": {
+        "commit": "a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58",
+        "status": "not_independently_accepted"
+      },
+      "review_obligations": [
+        "R4",
+        "R6",
+        "R7",
+        "R8"
+      ]
     },
     {
       "id": "DSC-V4",
       "title": "Conditional signed integer arithmetic safety",
       "status": "proposed",
-      "accepted_evidence": []
+      "accepted_evidence": [],
+      "specification": "docs/RLT-DSC-001b.md#dsc-v4",
+      "source_baseline": "a3eb106715638e316eb03af383dc27aad2e89536",
+      "reported_evidence": {
+        "commit": "a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58",
+        "status": "not_independently_accepted"
+      },
+      "review_obligations": [
+        "R5",
+        "R6",
+        "R8"
+      ]
     },
     {
       "id": "DSC-V5",
       "title": "Money-supply bookkeeping identity",
       "status": "proposed",
-      "accepted_evidence": []
+      "accepted_evidence": [],
+      "specification": "docs/RLT-DSC-001b.md#dsc-v5",
+      "source_baseline": "a3eb106715638e316eb03af383dc27aad2e89536",
+      "reported_evidence": {
+        "commit": "a8ac58f15f3574cce5c4a88d67a8e7d95a46fc58",
+        "status": "not_independently_accepted"
+      },
+      "review_obligations": [
+        "R3",
+        "R6",
+        "R8"
+      ]
     },
     {
       "id": "DSC-SUS-01",
