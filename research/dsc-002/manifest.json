@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "research_id": "RLT-DSC-002",
+  "status": "candidate_review_pending",
+  "source": {
+    "repository": "https://github.com/thinkthoughts/CurecoinSource",
+    "commit": "a3eb106715638e316eb03af383dc27aad2e89536",
+    "tree": "fed743db72bbc8b4c63d07d098885176e85a442d"
+  },
+  "research": {
+    "commit": "af672cb71d3377137f4ba459268c997929591923",
+    "tree": "b3ec7745539ad0fe4aaf23b8d5b515668e03ee02",
+    "branch": "rlt-dsc-002",
+    "entrypoint": "rlt-dsc-002/run_all.sh",
+    "reports": [
+      "RLT-DSC-002-VERIFICATION-REFINEMENT.md",
+      "RLT-DSC-002-SUSTAINABILITY-CORRESPONDENCE.md"
+    ],
+    "lean_toolchain_reported": "4.15.0"
+  },
+  "proposals": {
+    "commit": "3b6f6ae5b32c7d3283a3aa1c448bfc21b6052139",
+    "tree": "ee9a98c875d60b41e4387549e292069934120446",
+    "branch": "rlt-dsc-002-proposals",
+    "entrypoint": "rlt-dsc-002/proposals/run_proposals.sh",
+    "consensus_changes": [
+      "P4"
+    ],
+    "unimplemented_consensus_designs": [
+      "P5"
+    ]
+  },
+  "review": {
+    "branch_identity": "checked_via_github",
+    "assessment_to_research_diff": "22 additions observed",
+    "proposal_diff": "inspected",
+    "lean_replay": "not_performed",
+    "cpp_replay": "not_performed",
+    "external_source_validation": "not_performed",
+    "acceptance": "pending"
+  },
+  "claims": [
+    {
+      "id": "DSC-V1",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V2",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V3",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V4",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-V5",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-SUS-01",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    },
+    {
+      "id": "DSC-SUS-02",
+      "status": "candidate_only",
+      "accepted_evidence": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "scope": "V1",
+      "issue": "Ordered decoder is not a permutation-invariant decoder.",
+      "required": "Prove canonical marker-based reconstruction for every permutation; reject malformed, duplicate and missing chunks; deployed decoder correspondence separate.",
+      "status": "open"
+    },
+    {
+      "id": "F2",
+      "scope": "V2",
+      "issue": "Exact scheduled subsidy sum is not actual issuance.",
+      "required": "Use upper-bound terminology for chain issuance; replay historical blocks separately.",
+      "status": "open"
+    },
+    {
+      "id": "F3",
+      "scope": "V1–V5",
+      "issue": "Axiom printing and forbidden-token scan are not fail-closed acceptance checks.",
+      "required": "Compare independently specified elaborated declarations; enforce axiom policy and proof replay; reject mismatches; adversarial tests.",
+      "status": "open"
+    },
+    {
+      "id": "F4",
+      "scope": "V4",
+      "issue": "Overflow reachability remains conditional.",
+      "required": "Register input value-age premises and prove or measure their applicability; no consensus changes.",
+      "status": "open"
+    },
+    {
+      "id": "F5",
+      "scope": "V5/D2",
+      "issue": "Registration-adjusted supply is not total spendable supply.",
+      "required": "Specify output identification, spentness, false positives, other unspendable outputs and cryptographic assumptions.",
+      "status": "open"
+    },
+    {
+      "id": "F6",
+      "scope": "SUS-02",
+      "issue": "Relative folding energy dominance and sustainability improvement are unmeasured.",
+      "required": "Specify workload equivalence, time/location, energy boundaries, embodied emissions and uncertainty; verify external sources.",
+      "status": "open"
+    }
+  ]
+}

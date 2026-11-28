@@ -11,7 +11,8 @@ Investigate the correspondence between scientific computation, recorded contribu
 | 001a | Purpose, architecture, policy, manifest and provisional claim register | Documentation baseline |
 | 001b | [Candidate specifications and independent review obligations](RLT-DSC-001b.md) | Registered; acceptance pending |
 | 001c | [Independent model checks and acceptance gate](RLT-DSC-001c.md) | Partial; source reproduction pending |
-| 002 | Checked mathematical proofs and source correspondence | Planned |
+| 002 | [Reported Lean model proofs and source correspondence candidate](RLT-DSC-002-REVIEW.md) | Preliminary review; acceptance pending |
+| 002a | Review findings and verification hardening | In progress (operator reported) |
 | 003 | Scientific contribution-to-reward correspondence | Planned |
 | SUS-001 | Sustainability measurements and candidate engineering refinements | Research direction |
 
